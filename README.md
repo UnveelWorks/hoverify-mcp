@@ -16,7 +16,7 @@ It's a standard MCP server over stdio, so it works with any agent that runs loca
 2. Add the server to your agent, as shown for each agent below.
 3. The first time the agent connects, the Hoverify icon shows a **!**. Click it and choose **Allow**.
 
-You only allow once per computer: every agent on it shares the same key, so the next ones connect without asking. **Forget** on the AI agent page disconnects them all, and Hoverify asks again next time. The connection switches itself off after 30 minutes without calls.
+You only allow once per computer: every agent on it shares the same key, so the next ones connect without asking. **Forget** on the AI agent page disconnects them all, and Hoverify asks again next time. The connection switches itself off after 30 minutes without calls. To keep it on longer, pick up to 8 hours under **Turn off after** on the same page.
 
 ### Add it to your agent
 
@@ -242,7 +242,7 @@ Screenshots are saved as image files in your system's temp folder, under `hoveri
 
 | The agent says | What to do |
 |---|---|
-| Hoverify isn't connected | Switch on **AI agent** in the popup. It switches off after 30 idle minutes and when you sign out. |
+| Hoverify isn't connected | Switch on **AI agent** in the popup. It switches off after 30 idle minutes, or the time set under **Turn off after**, and when you sign out. |
 | Hoverify is asking whether to let this agent connect | Click the Hoverify icon and choose **Allow**. |
 | Hoverify isn't connected, and another app already uses port 47862 | Pick a free port under **Port** on Hoverify's AI agent page, then add the server to your agent again with the snippets there. They set `HOVERIFY_MCP_PORT` to the same port. |
 | Another agent session holds the connection and uses a different key file | The agents run with different home folders, so each made its own key. Set `HOVERIFY_HOME` to the same folder for all of them. |
